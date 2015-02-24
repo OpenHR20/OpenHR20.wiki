@@ -3,7 +3,10 @@ The Helical Antenna is a simple construction, which can be made out of ordinary 
 
 ![Helical Antenna Example](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj-AOedKd_jT3hNuU3QMy-U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 
-![Common "rubber duck" Helical Antenna](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNcLWats8BN5ZIy92ZmnueenXqq1P6IJwR84qzIUPJB3axMmMs)
+*** ![Common used Helical Antenna "Rubber Ducki"](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNKUx6SwYSVW3TQvFrreGYpiPbkSlVxLRl9-oKiJYAZA4USUg_)
+
+
+
 
 
 
