@@ -5,7 +5,7 @@ The Helical Antenna is a simple construction.
 U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 
 It can be made out of ordinary copper wire with the help 
-of the following calculator: ![Helical Antenna calculator](http://www.daycounter.com/Calculators/Helical-Antenna-Design-Calculator.phtml) 
+of the following calculator: [Helical Antenna calculator](http://www.daycounter.com/Calculators/Helical-Antenna-Design-Calculator.phtml) 
 
 Here is another very common example for Helical Antenna for mobile units:
 ![Common used Helical Antenna "Rubber Ducki"](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNKUx6SwYSVW3TQvFrreGYpiPbkSlVxLRl9-oKiJYAZA4USUg_)
