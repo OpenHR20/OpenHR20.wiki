@@ -11,7 +11,10 @@ U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 
 868 MHz: Turns =  9, Coil Diam = 5.5mm, Wire Diam = 0.8mm, Coil length = 13mm
 
-
+The stub length from the last coil to the solder stub = 4.5mm
+.
+.
+.
 
 <B>The material of the coil can be either solid copper wire or silver plated copper wire.</B>
 
