@@ -8,7 +8,7 @@ U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 <B>Some technical data for common frequencies:</B>
 
 433 MHZ: Turns = 17, Coil Diam = 5.5mm, Wire Diam = 0.5mm, Coil length = 22mm
-![433 MHz Helical Antenna]
+![433 MHz Helical Antenna](http://img.alibaba.com/img/pb/961/589/891/891589961_415.jpg)
 
 868 MHz: Turns =  9, Coil Diam = 5.5mm, Wire Diam = 0.8mm, Coil length = 13mm
 ![868 MHz Helical Antenna](http://g02.a.alicdn.com/kf/UT8PIKMXfXXXXagOFbXN/119404854/UT8PIKMXfXXXXagOFbXN.jpg)
