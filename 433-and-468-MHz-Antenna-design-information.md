@@ -7,9 +7,9 @@ U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 
 Some technical data for common frequencies:
 
-433 MHZ: Turns = 25, Coil Diam = 4.5mm, Wire Diam = 0.5mm, Coil length = 22mm
+433 MHZ: Turns = 17, Coil Diam = 5.5mm, Wire Diam = 0.5mm, Coil length = 22mm
 
-468 MHz: Turns =  9, Coil Diam = 5.5mm, Wire Diam = 0.8mm, Coil length = 13mm
+868 MHz: Turns =  9, Coil Diam = 5.5mm, Wire Diam = 0.8mm, Coil length = 13mm
 
 The material of the coil can be either solid copper wire or silver plated copper wire.
 
