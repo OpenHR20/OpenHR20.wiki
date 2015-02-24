@@ -13,7 +13,7 @@ Some technical data for common frequencies:
 
 The material of the coil can be either solid copper wire or silver plated copper wire.
 
-The solid copper wire when pulled strongly gets a nice tension. To pull the copper wire you start using 1mm solid copper wire which is fixed to a sturdy anchor point. Take a peace of wood and wind the other end to the wood. Now start pulling with both hands on the wood side very slowly, until you notice the tension in the copper wire is getting loose - now pull it 20-30% in length with increased speed. This results in a very strong copper wire with a much higher tension and perfect straightness with a diameter around 0,5 - 0.8mm.
+The solid copper wire when pulled strongly gets a nice tension. To pull the copper wire you start using 1mm solid copper wire which is fixed to a sturdy anchor point. Take a peace of wood and wind the other end to the wood. Now start pulling with both hands on the wood side very slowly, until you notice the tension in the copper wire is getting loose - now pull it 20-30% in length with increased speed. This results in a very strong copper wire with a much higher tension, stiffness and perfect straightness with a diameter around 0,5 - 0.8mm.
 
 
 Here is another very common example for Helical Antennas used in mobile applications:
