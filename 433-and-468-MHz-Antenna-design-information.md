@@ -6,8 +6,8 @@ U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 
 Some technical data for common ferquencies:
 
-433 MHZ, Number of turns = 23.5, Coil Diameter = 5.5mm, Wire Diameter = 0.8 - 1.2mm, stub length = 12mm
-468 MHz, Number of turns = 13.5, Coil Diameter = 5.5mm, Wire Diameter = 0.8 - 1.2mm, stub length = 12mm
+433 MHZ, Number of turns = 23.5, Coil Diameter = 5.5mm, Wire Diameter = 0.8 - 1.2mm
+468 MHz, Number of turns = 13.5, Coil Diameter = 5.5mm, Wire Diameter = 0.8 - 1.2mm
 
 
 
