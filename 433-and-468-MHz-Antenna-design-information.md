@@ -9,6 +9,7 @@ Some technical data for common frequencies:
 
 433 MHZ: 
 Number of turns = 25, Coil Diameter = 4.5mm, Wire Diameter = 0.5mm, Coil length = 22mm
+
 468 MHz:
 Number of turns =  9, Coil Diameter = 5.5mm, Wire Diameter = 0.8mm, Coil length = 13mm
 
