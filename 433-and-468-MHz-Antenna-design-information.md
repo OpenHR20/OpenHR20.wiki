@@ -11,9 +11,8 @@ Some technical data for common frequencies:
 468 MHz, Number of turns = 13.5, Coil Diameter = 5.5mm, Wire Diameter = 0.8 - 1.2mm
 
 The material of the coil can be either solid copper wire or silver plated copper wire.
-The solid copper wire when pulled strongly gets a nice tension. 
-Pulling copper wire:
-You start using 1.5mm solid copper wire and pull it 20-30% in length, which results in a diameter of 1.2mm.
+
+The solid copper wire when pulled strongly gets a nice tension. To pull the copper wire you start using 1.5mm solid copper wire which is fixed to a sturdy anchor point. Take a peace of wood and wind the other end to the wood. Now start pulling with both hands on the wood side very slowly, until you notice the loosing of tension in the copper wire - now pull it 20-30% in length with increased speed. This results in a very strong copper wire which a much higher tension and perfect straightness with a diameter around 1.2mm.
 
 
 Here is another very common example for Helical Antenna for mobile units:
