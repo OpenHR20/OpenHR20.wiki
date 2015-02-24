@@ -5,7 +5,7 @@ The Helical Antenna is a simple construction made from wound solid copper wire.<
 U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 
 
-<B>Some technical data for common frequencies:</B>
+<B>Some technical Antenna data for common frequencies:</B>
 
 433 MHZ: Turns = 17, Coil Diam = 5.5mm, Wire Diam = 0.5mm, Coil length = 22mm
 ![433 MHz Helical Antenna](http://img.alibaba.com/img/pb/961/589/891/891589961_415.jpg)
