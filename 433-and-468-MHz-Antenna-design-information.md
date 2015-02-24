@@ -8,10 +8,10 @@ U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 Some technical data for common frequencies:
 
 433 MHZ: 
-Number of turns = 25, Coil Diameter = 4.5mm, Wire Diameter = 0.5mm, Coil length = 22mm
+Turns = 25, Coil Diameter = 4.5mm, Wire Diameter = 0.5mm, Coil length = 22mm
 
 468 MHz:
-Number of turns =  9, Coil Diameter = 5.5mm, Wire Diameter = 0.8mm, Coil length = 13mm
+Turns =  9, Coil Diameter = 5.5mm, Wire Diameter = 0.8mm, Coil length = 13mm
 
 The material of the coil can be either solid copper wire or silver plated copper wire.
 
