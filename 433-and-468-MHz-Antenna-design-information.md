@@ -12,7 +12,7 @@ Some technical data for common frequencies:
 868 MHz: Turns =  9, Coil Diam = 5.5mm, Wire Diam = 0.8mm, Coil length = 13mm
 
 
-****The material of the coil can be either solid copper wire or silver plated copper wire.
+</B>The material of the coil can be either solid copper wire or silver plated copper wire.</B>
 
 The solid copper wire when pulled strongly gets a nice tension. To pull the copper wire you start using 1mm solid copper wire which is fixed to a sturdy anchor point. Take a peace of wood and wind the other end to the wood. Now start pulling with both hands on the wood side very slowly, until you notice the tension in the copper wire is getting loose - now pull it 20-30% in length with increased speed. This results in a very strong copper wire with a much higher tension, stiffness and perfect straightness with a diameter around 0,5 - 0.8mm.
 
