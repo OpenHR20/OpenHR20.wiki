@@ -16,8 +16,11 @@ The stub length from the last coil to the solder stub = 7mm at 433 MHz and 4.5mm
 <B>Here is how to make such a helical Antenna.</B>
 1. The material of the coil can be either solid copper wire or silver plated copper wire.
 The solid copper wire when pulled strongly gets a nice tension. 
+
 2. To pull the copper wire you start using 1mm solid copper wire which is fixed to a sturdy anchor point. Take a peace of wood and wind the other end to the wood. Now start pulling with both hands on the wood side very slowly, until you notice the tension in the copper wire is getting loose - now pull it 20-30% in length with increased speed. This results in a very strong copper wire with a much higher tension, stiffness and perfect straightness with a diameter around 0,5 - 0.8mm.
+
 3. Now take a rod like pencil or a drill with 5mm Diameter and wind the wire around the rod as many time as mentioned above in the drawing according to the desired frequency.
+
 4. Take care to create the groundplane stub on the lower end. It requires you to bend the wire in the axis away from the coil until it makes a small knee. Now add 3mm of wire by bending it 90 degree to the stub and the helical Antenna is finished.
 
 ***
