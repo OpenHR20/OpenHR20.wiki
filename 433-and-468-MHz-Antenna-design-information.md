@@ -7,14 +7,18 @@ U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 
 <B>Some technical data for common frequencies:</B>
 
-433 MHZ: 
+<B>433 MHZ: </B>
 
 * Turns = 17, Coil Diam = 5.5mm, Wire Diam = 0.5mm, Coil length = 22mm
-* The groundplane stub between last turn and solder stub = 7mm at 433 MHz 
+* The groundplane stub between last turn and solder stub = 7mm 
 
-868 MHz: Turns =  9, Coil Diam = 5.5mm, Wire Diam = 0.8mm, Coil length = 13mm
+<B>868 MHz:</B>
 
-and 4.5mm at 868 MHz
+* Turns =  9, Coil Diam = 5.5mm, Wire Diam = 0.8mm, Coil length = 13mm
+
+* The groundplane stub between last turn and solder stub = 4.5 mm
+
+
 ***
 <B>Here is how to make such a helical Antenna.</B>
 
@@ -31,7 +35,6 @@ The solid copper wire when pulled strongly gets a nice tension.
 <B>Here is another very common example for Helical Antennas </B>
 
 ![Common used Helical Antenna "Rubber Ducki"](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNKUx6SwYSVW3TQvFrreGYpiPbkSlVxLRl9-oKiJYAZA4USUg_)
-
 
 
 
