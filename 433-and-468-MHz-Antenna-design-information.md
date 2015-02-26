@@ -14,6 +14,7 @@ U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 The stub length from the last coil to the solder stub = 7mm at 433 MHz and 4.5mm at 868 MHz
 ***
 <B>Here is how to make such a helical Antenna.</B>
+
 1. The material of the coil can be either solid copper wire or silver plated copper wire.
 The solid copper wire when pulled strongly gets a nice tension. 
 
