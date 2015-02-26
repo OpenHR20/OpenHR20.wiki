@@ -15,7 +15,6 @@ U9T3gJCIzAFw5DJsTGqtPKeO6njMNg)
 <B>868 MHz:</B>
 
 * Turns =  9, Coil Diam = 5.5mm, Wire Diam = 0.8mm, Coil length = 13mm
-
 * The groundplane stub between last turn and solder stub = 4.5 mm
 
 
