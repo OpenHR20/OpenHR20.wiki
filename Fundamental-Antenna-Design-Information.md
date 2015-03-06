@@ -1,7 +1,7 @@
 ***
 [RFM.COM - Small sized antennas for low power application](http://www.rfm.com/products/apnotes/antenna.pdf)
 * Great basic informations about Antenna design theory and terminology
-* Very good basic information about placement of Antennas
+* Very good information about do's and dont's of Antenna placement
 
 ***
 [TI.COM - AN003 - Antennas for Short Range Devices](http://www.ti.com/lit/an/swra088/swra088.pdf)
